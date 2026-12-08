@@ -56,7 +56,15 @@ abc_notation: |-
   %%textfont arial 8
   %%center .
   %%center © 2026 All Rights Reserved.
-sanitized_abc: ''
+sanitized_abc: |-
+  K:none  M:2/4  L:1/8
+  L:1/8
+  M:2/4
+  K:F#
+  K:none
+  A2 A2 | AA A2 | AA AA |$ AA A2 ||
+  M: 2/4
+  A/A/A/A/ A2 | AA AA |$ AA AA | AA AA | A2 z2 |]
 abc_image: ''
 abc_tempo: 120
 abc_scores: []
