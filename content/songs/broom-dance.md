@@ -5,16 +5,29 @@ draft: false
 unlisted: false
 featured: false
 card_image: /images/uploads/gabriel-lenca-8AHSaUA5q_0-unsplash.jpg
-tonal_concepts: []
-rhythmic_concepts: []
-activity_types: []
-social_concepts: []
-movement_concepts: []
+tonal_concepts:
+  - Low So
+  - So-Do
+rhythmic_concepts:
+  - Rests
+  - 1/8 Notes
+activity_types:
+  - Longways Sets
+  - Folk Dance
+social_concepts:
+  - Taking Turns
+  - Sharing
+movement_concepts:
+  - Creative Movement
 supports_adaptations: []
 language_origins: []
-keys: []
-modes: []
-meters: []
+keys:
+  - D
+modes:
+  - Major
+meters:
+  - Duple
+  - 4/4
 source: ''
 source_url: ''
 panels: []
