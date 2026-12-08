@@ -56,7 +56,13 @@ abc_notation: |-
   %%textfont arial 9
   %%center .
   %%center © 2026 All Rights Reserved.
-sanitized_abc: ''
+sanitized_abc: |-
+  K:G  M:2/4  L:1/8
+  M:2/4
+  L:1/8
+  K:G
+  GG A/2A/2B | G2D2 | GG AB | G2D2 ||
+  BB/2B/2 B2 | BB/2B/2 B2 | GG A/2A/2B | G2G2|]
 abc_image: ''
 abc_tempo: 100
 abc_scores:
