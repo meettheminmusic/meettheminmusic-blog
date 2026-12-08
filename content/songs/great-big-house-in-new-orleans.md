@@ -131,7 +131,7 @@ ostinato_abc: |-
   z2 |z2 |z2 |z c |]
   V:V4
   %%MIDI program 12
-  [F,C] z |[F,C] z |[F,C] [F,C] |[F,C] z |]
+  [F,,C,] z |[F,,C,] z |[F,,C,] [F,,C,] |[F,,C,] z |]
   w: Pie, |pie. |I want |pie. |
 ---
 
