@@ -32,7 +32,14 @@ source: ''
 source_url: ''
 panels: []
 abc_notation: ''
-sanitized_abc: ''
+sanitized_abc: |-
+  K:F  M:4/4  L:1/16
+  M:4/4
+  L:1/16
+  K:F
+  cccc A2c2 F2A2 A2A2 | G2AB A2G2 A2AAA4||
+  M: 4/4
+  cccc A2c2 F2A2 A2A2 | G2AB A2G2 F2FFF4:|]
 abc_image: ''
 abc_tempo: null
 abc_scores:
