@@ -124,15 +124,15 @@
 
       {{/* ── Asset loading. Emitted directly, not via .Store "loaded" flags: hugo server keeps
              .Store across rebuilds, so flags stayed true and the tags vanished after any edit. ── */}}
-      <link rel="stylesheet" href="/css/abc-player.css">
+      <link rel="stylesheet" href="{{ partial "versioned.html" "/css/abc-player.css" }}">
       {{- if $anyNote -}}
-        <script src="/js/abcjs-6.4.4-min.js"></script><script src="/js/abc-player-coordinator.js"></script>
-        <link rel="stylesheet" href="/css/lyrics-panel.css">
-        <script src="/js/lyrics.js" defer></script>
+        <script src="{{ partial "versioned.html" "/js/abcjs-6.4.4-min.js" }}"></script><script src="{{ partial "versioned.html" "/js/abc-player-coordinator.js" }}"></script>
+        <link rel="stylesheet" href="{{ partial "versioned.html" "/css/lyrics-panel.css" }}">
+        <script src="{{ partial "versioned.html" "/js/lyrics.js" }}" defer></script>
       {{- end -}}
       {{- if $anyBraille -}}
-        <link rel="stylesheet" href="/css/braille-panel.css">
-        <script src="/js/braille.js"></script>
+        <link rel="stylesheet" href="{{ partial "versioned.html" "/css/braille-panel.css" }}">
+        <script src="{{ partial "versioned.html" "/js/braille.js" }}"></script>
       {{- end -}}
 
       <div class="song-notation-block">

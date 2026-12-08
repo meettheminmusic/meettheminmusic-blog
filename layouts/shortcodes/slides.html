@@ -12,7 +12,7 @@
 
 {{- if not (.Page.Store.Get "slideshow-js-loaded") -}}
   {{- .Page.Store.Set "slideshow-js-loaded" true -}}
-  <script src="/js/slideshow.js"></script>
+  <script src="{{ partial "versioned.html" "/js/slideshow.js" }}"></script>
 {{- end -}}
 
 {{- if gt $count 0 -}}

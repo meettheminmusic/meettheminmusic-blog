@@ -1,0 +1,5 @@
+{{- /* Returns a static asset path with a content-hash query, e.g. /js/lyrics.js?v=1a2b3c4d.
+       The live site lets browsers reuse /js and /css files for 4 hours, so without this a
+       browser can pair a new page with an old script after a deploy. Usage:
+       src="{{ partial "versioned.html" "/js/lyrics.js" }}" */ -}}
+{{- return printf "%s?v=%s" . (substr (readFile (printf "static%s" .) | md5) 0 8) -}}

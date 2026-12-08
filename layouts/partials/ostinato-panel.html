@@ -4,7 +4,7 @@
        abcjs is loaded by songs/single.html before this partial. */ -}}
 {{- $abc := .Params.ostinato_abc -}}
 {{- $id  := printf "ostinato-%s" .File.UniqueID -}}
-<link rel="stylesheet" href="/css/ostinato-panel.css">
+<link rel="stylesheet" href="{{ partial "versioned.html" "/css/ostinato-panel.css" }}">
 <details class="lyrics-panel ostinato-panel" id="{{ $id }}">
   <summary class="lyrics-summary">
     <span class="lyrics-summary-label">Ostinato</span>
@@ -27,4 +27,4 @@
     <div class="op-score" id="{{ $id }}-score"></div>
   </div>
 </details>
-<script src="/js/ostinato-player.js"></script>
+<script src="{{ partial "versioned.html" "/js/ostinato-player.js" }}"></script>

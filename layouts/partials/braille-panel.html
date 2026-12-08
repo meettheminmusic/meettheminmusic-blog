@@ -2,11 +2,11 @@
 {{- if $abc -}}
   {{- if not (.Store.Get "braille-css-loaded") -}}
     {{- .Store.Set "braille-css-loaded" true -}}
-    <link rel="stylesheet" href="/css/braille-panel.css">
+    <link rel="stylesheet" href="{{ partial "versioned.html" "/css/braille-panel.css" }}">
   {{- end -}}
   {{- if not (.Store.Get "braille-js-loaded") -}}
     {{- .Store.Set "braille-js-loaded" true -}}
-    <script src="/js/braille.js"></script>
+    <script src="{{ partial "versioned.html" "/js/braille.js" }}"></script>
   {{- end -}}
 
   {{- $id := printf "braille-%s" .File.UniqueID -}}
