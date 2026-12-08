@@ -274,6 +274,13 @@
     var result = ABCJS.renderAbc(scoreEl.id, abcSource, opts);
     player.visualObj = result && result[0] ? result[0] : null;
 
+    // abcjs honors %%printtempo 0 only for the header Q:, so mid-tune tempo changes
+    // (used to keep the beat steady across meter changes, e.g. 2/4 <-> 6/8) still print.
+    if (/^%%printtempo\s+0/m.test(abcSource)) {
+      var marks = scoreEl.querySelectorAll('.abcjs-tempo');
+      for (var t = 0; t < marks.length; t++) { marks[t].style.display = 'none'; }
+    }
+
     // Strip any abcjs selection classes so red highlights never appear
     // in the rendered score or in PNG exports.
     var selected = scoreEl.querySelectorAll('[class*="abcjs-note_selected"], [class*="abcjs-note-selected"]');
