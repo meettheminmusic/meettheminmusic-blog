@@ -110,5 +110,5 @@ ostinato_abc: |-
   K:C
   V:V1
   %%MIDI program 12
-  [G,,D,]2 [G,,D,] [G,,D,] |[D,,D,]2 [D,,D,] [D,,D,] |]
+  [G,D]2 [G,D] [G,D] |[D,D]2 [D,D] [D,D] |]
 ---
