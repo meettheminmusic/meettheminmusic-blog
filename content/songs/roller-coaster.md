@@ -40,7 +40,13 @@ abc_notation: |-
   %%textfont arial 9
   %%center .
   %%center © 2026 All Rights Reserved.
-sanitized_abc: ''
+sanitized_abc: |-
+  K:C  M:2/4  L:1/8
+  M:2/4
+  L:1/8
+  K:C
+  GG AA | GG E2 |GG AA | GG E2 ||
+  GG AA | GG E2 |GG AA | G2 E2 ||
 abc_image: ''
 abc_tempo: 100
 abc_scores: []
