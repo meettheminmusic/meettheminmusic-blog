@@ -61,7 +61,15 @@ abc_notation: |-
   %%textfont arial 9
   %%center .
   %%center © 2026 All Rights Reserved.
-sanitized_abc: ''
+sanitized_abc: |-
+  K:F  M:4/4  L:1/8
+  M:4/4
+  L:1/8
+  K:F
+  C2 | F F2 F D2 C2 | [M:5/4] F2 F F2 F F2 C2|
+  [M:4/4] F F2 F D2 C2 | [M:5/4] F2 FG AG F2 C2 ||
+  |:[M:4/4] F F2 F DD C2 |F F2 F DD C2 :|
+  F2 z2 F2 z2 | F2 z2 z2 |]
 abc_image: ''
 abc_tempo: 120
 abc_scores: []
