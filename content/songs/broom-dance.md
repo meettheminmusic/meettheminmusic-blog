@@ -44,7 +44,15 @@ abc_notation: |-
   %%textfont arial 8
   %%center .
   %%center © 2026 All Rights Reserved.
-sanitized_abc: ''
+sanitized_abc: |-
+  K:D  M:4/4  L:1/8
+  L:1/8
+  M:4/4
+  K:D
+  A,2 D2 D2 D2 | D2 C2 E2 z2 | A,2 E2 E2 E2 | E2 D2 F2 z2 ||
+  D2 F2 A2 z2 | B2 B2 A2 z2 | G2 G2 F2 F2 | E4 D2 z2 ||
+  A,2 D2 D2 D2 | DC B,C E2 z2 | A,2 E2 E2 E2 | ED CD F2 z2 ||
+  D2 F2 A2 z A |$ B2 B2 A2 z2 | G2 G2 F2 F2 | FE DE D2 z2 |]
 abc_image: ''
 abc_tempo: 180
 abc_scores: []
