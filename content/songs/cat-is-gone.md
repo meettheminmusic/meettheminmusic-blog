@@ -119,11 +119,11 @@ ostinato_abc: |-
   T:
   M:4/4
   L:1/4
-  Q:112
+  Q:1/4=112
   %%score [V1 V2 V3]
   V:V1 clef=treble name="Soprano xylophone" snm="S.X."
   V:V2 clef=treble name="Alto xylophone" snm="A.X."
-  V:V3 clef=treble name="Bass xylophone" snm="B.X."
+  V:V3 clef=bass name="Bass xylophone" snm="Bass"
   K:C
   V:V1
   %%MIDI program 13
@@ -132,6 +132,6 @@ ostinato_abc: |-
   %%MIDI program 13
   c d e g |]
   V:V3
-  %%MIDI program 13
-  [cg]2 [cg]2 |]
+  %%MIDI program 12
+  [C,G,]2 [C,G,]2 |]
 ---

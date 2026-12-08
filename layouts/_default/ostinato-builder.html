@@ -552,6 +552,9 @@ const PITCHED_INSTRUMENTS = [
   { id:'marimba',      label:'Marimba',      gm:12 },
   { id:'metallophone', label:'Metallophone', gm:11 },
   { id:'celesta',      label:'Celesta',      gm:8  },
+  // Bass bars: written in bass clef two octaves below the palette; GM xylophone sounds thin
+  // that low, so it plays with the marimba sound.
+  { id:'bassxylophone', label:'Bass xylophone', gm:12, clef:'bass', octaveShift:-2 },
 ];
 // Unpitched percussion -> GM percussion note (played on channel 10 via program 128 + drummap).
 const PERC_SOUNDS = [
@@ -754,6 +757,7 @@ function flattenBar(cells, part) {
       if (isRest) tok = 'z';
       else if (part.kind === 'bordun') {
         var ps = (seg.data.pitches && seg.data.pitches.length) ? seg.data.pitches : [KEYS[project.key].do];
+        if (inst.octaveShift) ps = ps.map(function(t){ return shiftOctave(t, inst.octaveShift); });
         tok = ps.length > 1 ? '[' + ps.join('') + ']' : ps[0];
       } else {
         tok = (X_NOTEHEADS && inst.head === 'x' ? '!style=x!' : '') + 'B';
@@ -772,6 +776,15 @@ function flattenBar(cells, part) {
     });
   });
   return items;
+}
+
+// Move an ABC pitch token (e.g. "^f'", "d", "G,") by whole octaves.
+function shiftOctave(tok, n) {
+  var m = tok.match(/^([\^_=]*)([A-Ga-g])([',]*)$/);
+  if (!m) return tok;
+  var oct = (m[2] === m[2].toUpperCase() ? 4 : 5) + (m[3].split("'").length - 1) - (m[3].split(',').length - 1) + n;
+  var L = m[2].toUpperCase();
+  return m[1] + (oct >= 5 ? L.toLowerCase() + "'".repeat(oct - 5) : L + ','.repeat(4 - oct));
 }
 
 // Flatten an entire part (its own bars), tiled to `targetBars`.
@@ -915,7 +928,7 @@ function voiceHeader(part, vid, showName) {
   var inst = instrumentFor(part);
   var nm = (showName === false) ? '' : ' name="' + partName(part) + '" snm="' + shortName(part) + '"';
   if (part.kind === 'bordun') {
-    var clef = (part.instrumentId === 'glockenspiel') ? 'treble+8' : 'treble';
+    var clef = instrumentFor(part).clef || ((part.instrumentId === 'glockenspiel') ? 'treble+8' : 'treble');
     return 'V:' + vid + ' clef=' + clef + nm;
   }
   return 'V:' + vid + ' clef=perc stafflines=1 stem=up' + nm;

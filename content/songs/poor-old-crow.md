@@ -121,13 +121,13 @@ ostinato_abc: |-
   T:
   M:2/4
   L:1/4
-  Q:100
+  Q:1/4=100
   %%score [V1]
-  V:V1 clef=treble name="Xylophone" snm="Xylop."
+  V:V1 clef=bass name="Bass xylophone" snm="Bass"
   K:C
   V:V1
-  %%MIDI program 13
-  [da]2 |]
+  %%MIDI program 12
+  [D,A,]2 |]
 ---
 
 {{< callout title="A Note on Mixolydian" >}}

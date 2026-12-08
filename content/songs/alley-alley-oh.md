@@ -104,11 +104,11 @@ ostinato_abc: |-
   T:
   M:4/4
   L:1/4
-  Q:110
+  Q:1/4=110
   %%score [V1]
-  V:V1 clef=treble name="Xylophone" snm="Xylop."
+  V:V1 clef=bass name="Bass xylophone" snm="Bass"
   K:C
   V:V1
-  %%MIDI program 13
-  [gd']2 [gd'] [gd'] |[dd']2 [dd'] [dd'] |]
+  %%MIDI program 12
+  [G,D]2 [G,D] [G,D] |[D,D]2 [D,D] [D,D] |]
 ---

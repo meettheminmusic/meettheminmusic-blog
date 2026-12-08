@@ -110,13 +110,13 @@ ostinato_abc: |-
   T:
   M:2/4
   L:1/4
-  Q:100
+  Q:1/4=100
   %%score [V1 V2 V3 V4]
   %%vocalfont Helvetica 14
   V:V1 clef=perc stafflines=1 stem=up name="Pat (lap)" snm="Pat"
   V:V2 clef=perc stafflines=1 stem=up name="Clap" snm="Clap"
   V:V3 clef=treble+8 name="Glockenspiel" snm="Glock."
-  V:V4 clef=treble name="Xylophone" snm="Xylop."
+  V:V4 clef=bass name="Bass xylophone" snm="Bass"
   K:C
   V:V1
   %%MIDI transpose -26
@@ -130,8 +130,8 @@ ostinato_abc: |-
   %%MIDI program 9
   z2 |z2 |z2 |z c |]
   V:V4
-  %%MIDI program 13
-  [fc'] z |[fc'] z |[fc'] [fc'] |[fc'] z |]
+  %%MIDI program 12
+  [F,C] z |[F,C] z |[F,C] [F,C] |[F,C] z |]
   w: Pie, |pie. |I want |pie. |
 ---
 
