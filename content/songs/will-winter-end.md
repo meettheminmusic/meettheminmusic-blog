@@ -111,4 +111,43 @@ abc_scores:
       B2 B2 | z2 z2 |B2 B2 | z2 z2 |]
     image: ''
     tempo: null
+  - label: Ostinati
+    notation: |-
+      %%textfont arial italic 11
+      X:1
+      T:Will Winter End
+      M:2/4
+      L:1/8
+      C:Cheryl Meade
+      A: 
+      Q:1/4=100
+      %%gchordfont Arial 12
+      %%vocalfont Arial 10
+      %%staffsep 50
+      %%stretchlast 1
+      %%barsperstaff 4
+      K:D phr
+      V:1 clef=perc stafflines=1 stem=up name="Hand Drum" snm="Hand Dr"
+      V:2 clef=perc stafflines=1 stem=up name="Hand Drum 2" snm="Hand Dr 2"
+      V:3 clef=perc stafflines=1 stem=up name="Hand Drum 3" snm="Hand Dr 3"
+      V:1 
+      %%MIDI program 0
+      B2 z2|B2 BB |B2 z2|B2 BB ||
+      B2 z2|B2 BB |B2 z2|B2 BB ||
+      B2 z2|B2 BB |B2 z2|B2 BB ||
+      B2 z2|B2 BB |B2 z2|B2 BB |]
+      V:2
+      %%MIDI program 0
+      BB B2 | z2 z2 |BB B2 | z2 z2 ||
+      BB B2 | z2 z2 |BB B2 | z2 z2 ||
+      BB B2 | z2 z2 |BB B2 | z2 z2 ||
+      BB B2 | z2 z2 |BB B2 | z2 z2 |]
+      V:3
+      %%MIDI program 0
+      B2 B2 | z2 z2 |B2 B2 | z2 z2 ||
+      B2 B2 | z2 z2 |B2 B2 | z2 z2 ||
+      B2 B2 | z2 z2 |B2 B2 | z2 z2 ||
+      B2 B2 | z2 z2 |B2 B2 | z2 z2 |]
+    image: ''
+    tempo: null
 ---
