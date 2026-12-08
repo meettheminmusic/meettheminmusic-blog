@@ -1,7 +1,5 @@
 ---
 title: Blue Bird
-seo_title: "Blue Bird: Lyrics and Sheet Music | Elementary Music"
-description: "Free sheet music and lyrics for 'Blue Bird,' a So-Mi and So-La circle-tag game tune for general music classrooms, in G Major, 4/4 meter throughout."
 date: 2026-06-17T20:27:00-04:00
 draft: false
 unlisted: false
@@ -60,7 +58,18 @@ abc_notation: |-
   %%textfont arial 9
   %%center .
   %%center © 2026 All Rights Reserved.
-sanitized_abc: ''
+sanitized_abc: |-
+  K:D  M:4/4  L:1/8
+  M:4/4
+  L:1/8
+  K:D
+  A2 F2 A2 F2| A2 AB A2 F2 | G2 E2 G2 E2 | G2 GA G2 E2 ||
+  M: 4/4
+  A2 F2 A2 F2| A2 AB A2 F2 | d4 dA FE| D4 D2 z2||
+  M:4/4
+  AA FF A2 F2 | AA AB A2 F2 | GG EE G2 E2 | GG GA G2 E2||
+  M:4/4
+  AA FF A2 F2 | AA AB A2 F2 | d4 dA FE| D4 D2 z2|]
 abc_image: ''
 abc_tempo: 100
 abc_scores:
@@ -93,4 +102,6 @@ abc_scores:
       w: Find a lit-tle friend and tap them on the shoul-der. Oh, John-y aren't you ti-red?
     image: ''
     tempo: 100
+description: Free sheet music and lyrics for 'Blue Bird,' a So-Mi and So-La circle-tag game tune for general music classrooms, in G Major, 4/4 meter throughout.
+seo_title: 'Blue Bird: Lyrics and Sheet Music | Elementary Music'
 ---
