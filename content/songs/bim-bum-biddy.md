@@ -1,7 +1,5 @@
 ---
 title: Bim Bum Biddy
-seo_title: "Bim Bum Biddy: Lyrics and Lesson Plan | Elementary Music"
-description: "Free notation, lyrics, and an elementary lesson plan for the challenging hand-clapping game 'Bim Bum Biddy,' built to teach grit, in D Major, 2/4 meter."
 date: 2026-04-19T21:23:00
 draft: false
 unlisted: false
@@ -26,6 +24,7 @@ meters:
   - 2/4
 source: ''
 source_url: ''
+panels: []
 abc_notation: |-
   %%textfont arial italic 9
   X:1 
@@ -54,10 +53,20 @@ abc_notation: |-
   %%textfont arial 9
   %%center .
   %%center © 2026 All Rights Reserved.
-sanitized_abc: ''
+sanitized_abc: |-
+  K:D  M:2/4  L:1/16
+  M:2/4
+  L:1/16
+  K:D
+  D2A2 D2A2| BAGB A2FG| A2GF GFE2| F2A2 z4||
+  D2A2 D2A2| BAGB A2FG| A2GF GFE2| F2D2 z4||
+  d4 A4 | BAGB A2FG| A2GF GFE2| F2A2 z4||
+  d4 A4 | BAGB A2FG| A2GF GFE2| F2D2 z4|]
 abc_image: ''
 abc_tempo: 120
 abc_scores: []
+description: Free notation, lyrics, and an elementary lesson plan for the challenging hand-clapping game 'Bim Bum Biddy,' built to teach grit, in D Major, 2/4 meter.
+seo_title: 'Bim Bum Biddy: Lyrics and Lesson Plan | Elementary Music'
 ---
 
 <u>**Activity**</u>
