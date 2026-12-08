@@ -1,0 +1,51 @@
+---
+title: Will Winter End
+date: 2026-12-08T12:50:00-05:00
+draft: false
+unlisted: true
+featured: false
+card_image: ''
+tonal_concepts: []
+rhythmic_concepts: []
+activity_types: []
+social_concepts: []
+movement_concepts: []
+supports_adaptations: []
+language_origins: []
+keys: []
+modes: []
+meters: []
+source: ''
+source_url: ''
+panels: []
+abc_notation: |-
+  %%textfont arial italic 11
+  X:1
+  T:Will Winter End
+  M:2/4
+  L:1/8
+  C:Cheryl Meade
+  A: 
+  Q:1/4=100
+  %%gchordfont Arial 12
+  %%vocalfont Arial 10
+  %%staffsep 50
+  %%stretchlast 1
+  %%barsperstaff 4
+  K:D phr
+  A2 AG |F2 FD | E2 F2 | D4||
+  w: Cold ic-y winds blow-a-cross my nose.
+  A2 Bc | d2 dA | c2 d2 | A4 ||
+  w:I'm real-ly fro-zen down to my toes.
+  d2 de |d2 A2| c2 B2 | A4||
+  w: Right now I'm rea-dy for the Spring.
+  A2 AG| F2 F-D |E2 F2| D4|]
+  w: 'Till then I'll have this_ song to sing.
+  %%textfont arial 9
+  %%center 
+  %%center
+sanitized_abc: ''
+abc_image: ''
+abc_tempo: 120
+abc_scores: []
+---
