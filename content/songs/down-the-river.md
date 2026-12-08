@@ -61,7 +61,18 @@ abc_notation: |-
   %%textfont arial 9
   %%center .
   %%center © 2026 All Rights Reserved.
-sanitized_abc: ''
+sanitized_abc: |-
+  K:G  M:6/8  L:1/8
+  M:6/8
+  L:1/8
+  K:G
+  D| BBB GGG | EEE D2 B,| D2D DEB,| D3 z2 D ||
+  M: 6/8
+  B2B G2G| EEE D2D | F2F FEF |G6 ||
+  M: 6/8
+  D2D DDD | E2E EEE | F2F FFF | G2A B3|
+  M: 6/8
+  D2D DDD | E2E EEE | F2F B2A | G3z3|]
 abc_image: ''
 abc_tempo: 120
 abc_scores: []
