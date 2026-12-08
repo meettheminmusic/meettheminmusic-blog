@@ -1,7 +1,5 @@
 ---
 title: Oliver Twist
-seo_title: "Oliver Twist: Lyrics and Lesson Plan | Elementary Music"
-description: "Free notation, lyrics, and an elementary lesson plan for the creative-movement circle song 'Oliver Twist,' teaching So-Mi patterns, in C Tritonic."
 date: 2026-06-17T21:09:00-04:00
 draft: false
 unlisted: false
@@ -55,10 +53,19 @@ abc_notation: |-
   %%textfont arial 9
   %%center .
   %%center © 2026 All Rights Reserved.
-sanitized_abc: ''
+sanitized_abc: |-
+  K:C  M:6/8  L:1/8
+  M:6/8
+  L:1/8
+  K:C
+  GGG A2A | G2G E2E| G2G A2A | G3E3 ||
+  M:6/8
+  G2G A3 | G2G E3 | G2G AAA| G2G E3|]
 abc_image: ''
 abc_tempo: 120
 abc_scores: []
+description: Free notation, lyrics, and an elementary lesson plan for the creative-movement circle song 'Oliver Twist,' teaching So-Mi patterns, in C Tritonic.
+seo_title: 'Oliver Twist: Lyrics and Lesson Plan | Elementary Music'
 ---
 
 <u>**Activity**</u>
