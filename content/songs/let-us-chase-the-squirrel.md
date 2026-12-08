@@ -1,7 +1,5 @@
 ---
 title: Let Us Chase the Squirrel
-seo_title: "Let Us Chase the Squirrel: Lesson Plan | Elementary Music"
-description: "Free notation, lyrics, and an elementary lesson plan for the outdoor chase game 'Let Us Chase the Squirrel,' teaching Do-Re-Mi-So, in F Major, 2/4 meter."
 date: 2026-05-04T12:41:00
 draft: false
 unlisted: false
@@ -32,6 +30,7 @@ meters:
   - 2/4
 source: ''
 source_url: ''
+panels: []
 abc_notation: |-
   %%textfont arial italic 11
   X:1
@@ -54,10 +53,19 @@ abc_notation: |-
   %%textfont arial 9
   %%center .
   %%center © 2026 All Rights Reserved.
-sanitized_abc: ''
+sanitized_abc: |-
+  K:F  M:2/4  L:1/8
+  M:2/4
+  L:1/8
+  K:F
+  FF FG | A2 c2 | FF GG | AA GG ||
+  M:2/4
+  FF FG | A2 c2 | FF GG | F2z2 ||
 abc_image: ''
 abc_tempo: 120
 abc_scores: []
+description: Free notation, lyrics, and an elementary lesson plan for the outdoor chase game 'Let Us Chase the Squirrel,' teaching Do-Re-Mi-So, in F Major, 2/4 meter.
+seo_title: 'Let Us Chase the Squirrel: Lesson Plan | Elementary Music'
 ---
 
 This is best done outdoors on grass.
