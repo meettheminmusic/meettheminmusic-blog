@@ -1,7 +1,5 @@
 ---
 title: Alley Alley Oh
-seo_title: "Alley Alley Oh: Lyrics and Sheet Music | Elementary Music"
-description: "Free sheet music and lyrics for 'Alley Alley Oh,' a So-Do bordun sea-shanty for elementary xylophone accompaniment practice, in G Major, 4/4 meter."
 date: 2026-09-01T22:47:00-04:00
 draft: false
 unlisted: false
@@ -34,7 +32,13 @@ source: ''
 source_url: ''
 panels: []
 abc_notation: ''
-sanitized_abc: ''
+sanitized_abc: |-
+  K:G  M:4/4  L:1/8
+  M:4/4
+  L:1/8
+  K:G
+  DD | G2 G2 BB BB| dd dd A3 A|BB BB G3 G| AA AA D2 DD ||
+  G2 G2 BB BB| dd dd A2 AA|B2 B2 c2 A2| G4 G4|]
 abc_image: ''
 abc_tempo: 110
 abc_scores:
@@ -93,4 +97,6 @@ abc_scores:
       %%center © 2026 All Rights Reserved.
     image: ''
     tempo: 110
+description: Free sheet music and lyrics for 'Alley Alley Oh,' a So-Do bordun sea-shanty for elementary xylophone accompaniment practice, in G Major, 4/4 meter.
+seo_title: 'Alley Alley Oh: Lyrics and Sheet Music | Elementary Music'
 ---
