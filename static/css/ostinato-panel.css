@@ -1,0 +1,61 @@
+/* Ostinato panel on song pages (layouts/partials/ostinato-panel.html). */
+.ostinato-panel {
+  --op-text: #2C2C2A;
+  --op-muted: #5F5E5A;
+  --op-accent: #0F6E56;
+  --op-accent-dark: #085041;
+  --op-tint: #E1F5EE;
+  --op-border: #d9d6cf;
+  margin-top: 2.5rem;
+  padding-top: 2.5rem;
+  border-top: 0.5px solid var(--neutral-100, #e5e3dd);
+}
+
+.op-toolbar, .op-mixer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 14px;
+  margin-bottom: 12px;
+}
+.op-mixer { gap: 8px 22px; }
+
+.op-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border: 1px solid var(--op-border);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--op-text);
+  font-family: inherit;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.op-btn:hover { background: var(--op-tint); border-color: var(--op-accent); color: var(--op-accent-dark); }
+.op-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.op-btn-primary, .op-btn.is-active { background: var(--op-accent); border-color: var(--op-accent); color: #fff; }
+.op-btn-primary:hover { background: var(--op-accent-dark); border-color: var(--op-accent-dark); color: #fff; }
+.op-btn-sm { padding: 4px 9px; font-size: 0.75rem; }
+.op-btn:focus-visible { outline: 2px solid var(--op-accent); outline-offset: 2px; }
+
+.op-check, .op-tempo, .op-part {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8125rem;
+  color: var(--op-muted);
+}
+.op-check { cursor: pointer; user-select: none; }
+.op-check input, .op-tempo-range, .op-vol { accent-color: var(--op-accent); cursor: pointer; }
+.op-tempo-range, .op-vol { width: 110px; }
+.op-tempo-num, .op-vol-val { font-weight: 600; color: var(--op-text); font-variant-numeric: tabular-nums; }
+.op-tempo-num { min-width: 28px; text-align: right; }
+.op-vol-val { min-width: 36px; }
+.op-part-name { font-weight: 600; color: var(--op-text); }
+
+.op-score { overflow-x: auto; }
+.op-score .abcjs-tempo { display: none; }

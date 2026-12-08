@@ -158,6 +158,7 @@
         {{- partial "notation-panel.html" (dict "page" $ "suffix" $uid "scores" $scores "sanitizedAbc" $abcLegacy "defaultTempo" $defTempo) -}}
         {{- if $anyNote -}}<div class="lyrics-panel-mount" data-song-uid="{{ $uid }}"></div>{{- end -}}
       {{- end -}}
+      {{- if .Params.ostinato_abc -}}{{- partial "ostinato-panel.html" . -}}{{- end -}}
       </div>{{/* end .song-notation-block */}}
 
       {{/* generic tab switcher (once per page; scoped per .abc-tabs) */}}

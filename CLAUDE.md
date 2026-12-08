@@ -58,6 +58,8 @@ Songs are the most complex content type. Key frontmatter fields:
 
 **Lyrics**: `static/js/lyrics.js` parses ABC `w:` (syllable) lines and renders them into a collapsible panel at `.lyrics-panel-mount`. Panel styles live in `static/css/lyrics-panel.css`.
 
+**Ostinato panel**: optional `ostinato_abc` frontmatter holds the Ostinato Builder's Copy ABC output verbatim. `layouts/partials/ostinato-panel.html` (called inside `.song-notation-block` in `layouts/songs/single.html`) renders it as a separate "Ostinato" panel below the notation, driven by `static/js/ostinato-player.js` (looping playback, count off, tempo, per-part volume/mute; playback core duplicated from the builder) and styled by `static/css/ostinato-panel.css` (`--op-` tokens, `.op-btn`). Only renders on songs that also have notation.
+
 **Slideshow**: `static/js/slideshow.js` manages image galleries rendered by the `slideshow` shortcode — keyboard navigation (arrows, F for fullscreen, Esc), iOS fullscreen detection, and slide counter.
 
 **Taxonomies** (10 dimensions used for filtering and related-content weighting):

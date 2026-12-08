@@ -34,4 +34,8 @@ abc_tempo: 120
 #       X:1
 #       ...
 #     image: ""
+# Ostinato (optional). Paste Copy ABC output from /ostinato-builder/ for a looping panel.
+# ostinato_abc: |
+#   X:1
+#   ...
 ---

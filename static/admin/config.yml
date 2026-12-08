@@ -116,6 +116,11 @@ collections:
             required: false
             value_type: "int"
             hint: "Leave blank to use the default tempo above."
+      - label: "Ostinato (ABC)"
+        name: "ostinato_abc"
+        widget: "text"
+        required: false
+        hint: "Paste the Copy ABC output from the Ostinato Builder. Shows a looping ostinato panel below the notation."
       - { label: "Notes", name: "body", widget: "markdown", required: false }
 
   - name: "books"
