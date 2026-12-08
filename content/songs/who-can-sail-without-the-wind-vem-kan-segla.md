@@ -1,7 +1,5 @@
 ---
 title: Who Can Sail Without The Wind? (Vem Kan Segla?)
-seo_title: "Who Can Sail Without the Wind? | Elementary Music"
-description: "Free notation, lyrics, and an elementary lesson plan for the Swedish lullaby 'Vem Kan Segla,' teaching flowing, rocking movement, in D Melodic Minor."
 date: 2026-09-10T10:05:00-04:00
 draft: false
 unlisted: false
@@ -64,10 +62,18 @@ abc_notation: |-
   %%textfont arial 9
   %%center .
   %%center © 2026 All Rights Reserved.
-sanitized_abc: ''
+sanitized_abc: |-
+  K:Dm  M:6/8  L:1/8
+  M:6/8
+  L:1/8
+  K:Dm
+  D2 E F3/2E/2D | A2 A A3 | B2 c d3/2c/2B | A3 A3 ||
+  G2 A B3/2A/2G | F2 F D3 | E3/2F/2E A,2 ^C | D3 D3 ||
 abc_image: ''
 abc_tempo: 70
 abc_scores: []
+description: Free notation, lyrics, and an elementary lesson plan for the Swedish lullaby 'Vem Kan Segla,' teaching flowing, rocking movement, in D Melodic Minor.
+seo_title: Who Can Sail Without the Wind? | Elementary Music
 ---
 
 This is a nice song about how we can need, how other people can help up make it through hard times, and how it can be hard when people go away from our lives. I like how the second verse talks about how we can do things on our own but it is still difficult when people leave us.
