@@ -30,7 +30,15 @@ source: ''
 source_url: ''
 panels: []
 abc_notation: ''
-sanitized_abc: ''
+sanitized_abc: |-
+  K:C  M:2/4  L:1/8
+  M:2/4
+  L:1/8
+  K:C
+  CC CD | E2 G2 | D2 G2 | E2 C2 ||
+  CC CD | E2 G2 | D2 G2 | C2 z2|]
+  A2 AA | G2 C2 | A2 AA | G2 C2 ||
+  CC CD | E2 G2 | D2 G2 | C2 z2|]
 abc_image: ''
 abc_tempo: 100
 abc_scores:
