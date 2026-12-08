@@ -159,6 +159,25 @@ abc_scores:
       %%center © 2026 All Rights Reserved.
     image: ''
     tempo: null
+ostinato_abc: |-
+  X:1
+  T:
+  M:6/8
+  L:1/4
+  Q:1/4=180
+  %%score [V1 V2]
+  %%vocalfont Helvetica 14
+  V:V1 clef=perc stafflines=1 stem=up name="Tambourine" snm="Tambo."
+  V:V2 clef=perc stafflines=1 stem=up name="Hand Drum" snm="Hand"
+  K:C
+  V:V1
+  %%MIDI transpose -17
+  B3/2 B3/2 |B B/2 B3/2 |B3/2 B3/2 |B B/2 B3/2 |]
+  w: Hop Hop |Hop don't stop. |Hop Hop |Hop don't stop. |
+  V:V2
+  %%MIDI transpose -8
+  B B/2 B3/2 |B3/2 B/2 B/2B/2 |B B/2 B3/2 |B/2B/2 B/2 B3/2 |]
+  w: Come a long. |Hop Chris- to- pher. |Come a long, |Chris- to- pher Stop! |
 ---
 
 I was looking for a nice little triple feel poem to build a chant around and discovered this nice poem by A.A. Milne.  This is split into 3 separate parts (Vocal, Shaker, and Drum) and each has a different challenge.: 

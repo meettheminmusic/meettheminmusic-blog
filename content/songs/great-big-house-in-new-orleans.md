@@ -105,6 +105,34 @@ abc_scores:
     tempo: 100
 seo_title: "Great Big House in New Orleans | Elementary Music"
 description: "Free bass xylophone bordun notation and lyrics for 'Great Big House in New Orleans,' an elementary general-music choice song, in F Pentatonic, 4/4 meter."
+ostinato_abc: |-
+  X:1
+  T:
+  M:2/4
+  L:1/4
+  Q:100
+  %%score [V1 V2 V3 V4]
+  %%vocalfont Helvetica 14
+  V:V1 clef=perc stafflines=1 stem=up name="Pat (lap)" snm="Pat"
+  V:V2 clef=perc stafflines=1 stem=up name="Clap" snm="Clap"
+  V:V3 clef=treble+8 name="Glockenspiel" snm="Glock."
+  V:V4 clef=treble name="Xylophone" snm="Xylop."
+  K:C
+  V:V1
+  %%MIDI transpose -26
+  z B |z B/2B/2 |z B |z B/2B/2 |]
+  w: Big. |It's so |Big. |It's so |
+  V:V2
+  %%MIDI transpose -32
+  !style=x!B/2 !style=x!B !style=x!B/2 |!style=x!B z |!style=x!B/2 !style=x!B !style=x!B/2 |!style=x!B z |]
+  w: I want some |pie! |I want some |pie! |
+  V:V3
+  %%MIDI program 9
+  z2 |z2 |z2 |z c |]
+  V:V4
+  %%MIDI program 13
+  [fc'] z |[fc'] z |[fc'] [fc'] |[fc'] z |]
+  w: Pie, |pie. |I want |pie. |
 ---
 
 This is a great song to bring out the bass xylophone or bass bars.

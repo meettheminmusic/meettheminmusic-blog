@@ -114,4 +114,24 @@ abc_scores:
     tempo: 112
 description: Free sheet music and lyrics for 'Cat is Gone,' a pentatonic Do-Mi-So echo tune for elementary xylophone improvisation practice, in Pentatonic, 4/4 meter.
 seo_title: 'Cat is Gone: Lyrics and Sheet Music | Elementary Music'
+ostinato_abc: |-
+  X:1
+  T:
+  M:4/4
+  L:1/4
+  Q:112
+  %%score [V1 V2 V3]
+  V:V1 clef=treble name="Soprano xylophone" snm="S.X."
+  V:V2 clef=treble name="Alto xylophone" snm="A.X."
+  V:V3 clef=treble name="Bass xylophone" snm="B.X."
+  K:C
+  V:V1
+  %%MIDI program 13
+  e d c d |]
+  V:V2
+  %%MIDI program 13
+  c d e g |]
+  V:V3
+  %%MIDI program 13
+  [cg]2 [cg]2 |]
 ---

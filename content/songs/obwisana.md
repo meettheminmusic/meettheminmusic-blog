@@ -125,6 +125,22 @@ abc_scores:
       [C,G,]4 [C,G,]4| [C,G,]4 [C,G,]4| [C,G,]4 [C,G,]4| [C,G,]4 [C,G,]4|]
     image: ''
     tempo: 100
+ostinato_abc: |-
+  X:1
+  T:
+  M:4/4
+  L:1/4
+  Q:100
+  %%score [V1 V2]
+  V:V1 clef=perc stafflines=1 stem=up name="Hand Drum" snm="Hand"
+  V:V2 clef=treble name="Marimba" snm="Marim."
+  K:C
+  V:V1
+  %%MIDI transpose -8
+  B B B B |]
+  V:V2
+  %%MIDI program 12
+  [cg]2 [cg]2 |]
 ---
 
 This is a fun passing game but can be challenging because it requires all students to pass accurately.  If students do not pass correctly, there will be  a pile-up of rocks/beanbags.

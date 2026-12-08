@@ -1,23 +1,29 @@
-{{- /* Looping ostinato panel for song pages.
+{{- /* Collapsible looping ostinato panel for song pages, styled like the lyrics panel
+       (reuses its .lyrics-panel/.lyrics-summary/.lyrics-body classes from lyrics-panel.css).
        Context: the page. Reads .Params.ostinato_abc (Copy ABC output from /ostinato-builder/).
        abcjs is loaded by songs/single.html before this partial. */ -}}
 {{- $abc := .Params.ostinato_abc -}}
 {{- $id  := printf "ostinato-%s" .File.UniqueID -}}
 <link rel="stylesheet" href="/css/ostinato-panel.css">
-<section class="ostinato-panel" id="{{ $id }}" aria-labelledby="{{ $id }}-heading">
-  <h2 class="song-panel-heading" id="{{ $id }}-heading">Ostinato</h2>
-  <script type="text/abc" class="op-abc">{{ $abc | safeHTML }}</script>
-  <div class="op-toolbar">
-    <button type="button" class="op-btn op-btn-primary op-play">&#9654; Play</button>
-    <button type="button" class="op-btn op-stop" disabled>&#9632; Stop</button>
-    <label class="op-check"><input type="checkbox" class="op-loop" checked> Loop</label>
-    <label class="op-check"><input type="checkbox" class="op-countoff"> Count off</label>
-    <label class="op-tempo">Tempo
-      <input type="range" class="op-tempo-range" min="40" max="208" step="2" value="100" aria-label="Tempo in beats per minute">
-      <span class="op-tempo-num">100</span> <span class="op-tempo-unit">BPM</span>
-    </label>
+<details class="lyrics-panel ostinato-panel" id="{{ $id }}">
+  <summary class="lyrics-summary">
+    <span class="lyrics-summary-label">Ostinato</span>
+    <span class="lyrics-count op-count"></span>
+  </summary>
+  <div class="lyrics-body">
+    <script type="text/abc" class="op-abc">{{ $abc | safeHTML }}</script>
+    <div class="op-toolbar">
+      <button type="button" class="op-btn op-btn-primary op-play">&#9654; Play</button>
+      <button type="button" class="op-btn op-stop" disabled>&#9632; Stop</button>
+      <label class="op-check"><input type="checkbox" class="op-loop" checked> Loop</label>
+      <label class="op-check"><input type="checkbox" class="op-countoff"> Count off</label>
+      <label class="op-tempo">Tempo
+        <input type="range" class="op-tempo-range" min="40" max="208" step="2" value="100" aria-label="Tempo in beats per minute">
+        <span class="op-tempo-num">100</span> <span class="op-tempo-unit">BPM</span>
+      </label>
+    </div>
+    <div class="op-mixer" role="group" aria-label="Part volumes"></div>
+    <div class="op-score" id="{{ $id }}-score"></div>
   </div>
-  <div class="op-mixer" role="group" aria-label="Part volumes"></div>
-  <div class="op-score" id="{{ $id }}-score"></div>
-</section>
+</details>
 <script src="/js/ostinato-player.js"></script>

@@ -939,7 +939,7 @@ function generateScoreABC(only) {
   var showLyricsGlobal = document.getElementById('vis-lyrics').checked;
 
   var vids = parts.map(function(_,i){ return 'V' + (i+1); });
-  var hdr = 'X:1\nT:\nM:' + project.meter + '\nL:' + abcLen() + '\nQ:' + project.tempo + '\n';
+  var hdr = 'X:1\nT:\nM:' + project.meter + '\nL:' + abcLen() + '\nQ:1/4=' + project.tempo + '\n';   // explicit unit: a bare Q: means eighth=n in 6/8 to abcjs, but loop math counts quarters
   hdr += '%%score [' + vids.join(' ') + ']\n';   // brackets = separate stacked staves
 
   var anyLyrics = showLyricsGlobal && parts.some(function(p){

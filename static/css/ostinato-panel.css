@@ -6,10 +6,8 @@
   --op-accent-dark: #085041;
   --op-tint: #E1F5EE;
   --op-border: #d9d6cf;
-  margin-top: 2.5rem;
-  padding-top: 2.5rem;
-  border-top: 0.5px solid var(--neutral-100, #e5e3dd);
 }
+/* Frame, summary, and chevron come from lyrics-panel.css (.lyrics-panel classes on the same element). */
 
 .op-toolbar, .op-mixer {
   display: flex;

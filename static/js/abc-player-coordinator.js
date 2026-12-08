@@ -8,6 +8,7 @@
  */
 (function () {
   'use strict';
+  if (window.AbcPlayerCoordinator) return;   // loaded twice (template + shortcode): keep the first
 
   /* ------------------------------------------------------------------
      Key reference tables

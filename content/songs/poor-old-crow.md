@@ -75,6 +75,47 @@ abc_scores:
       %%center © 2026 All Rights Reserved.
     image: ''
     tempo: 100
+  - label: Melody + Bordun
+    notation: |-
+      %%textfont arial italic 11
+      X:1 
+      T:Poor Old Crow
+      M:2/4
+      L:1/8
+      C:arr. P. Eric Bottorff
+      A: MeetThemInMusic.com 
+      %%printtempo 0
+      %%gchordfont Arial 12
+      %%vocalfont Arial 12
+      %%staffsep 70
+      %%barsperstaff 5
+      %%stretchlast 1
+      K:Gmix
+      V:1
+      DD F2| DD F2 |AA AG|FE D2 ||
+      w: Poor old crow. Poor old crow. Just as black as crows could be.
+      M: 2/4
+      DD F2| DD F2 |AA AG|FE D2 ||
+      w: Poor old crow. Poor old crow. Just as black as crows could be.
+      M: 2/4
+      AA c3/2d/2 | AA c2 | dd/2d/2 dc | GF D2||
+      w: Old he crow said to his mate "what shall we do for meat to eat?"
+      M: 2/4
+      DD F2| DD F2 |AA AG|FE D2 |]
+      w: Poor old crow. Poor old crow. Just as black as crows could be.
+      V:2 clef=bass
+      [D,4A,4]| [D,4A,4]|[D,4A,4]|[D,4A,4]||
+      M: 2/4
+      [D,4A,4]| [D,4A,4]|[D,4A,4]|[D,4A,4]||
+      M: 2/4
+      [D,4A,4]| [D,4A,4]|[D,4A,4]|[D,4A,4]||
+      M: 2/4
+      [D,4A,4]| [D,4A,4]|[D,4A,4]|[D,4A,4]|] 
+      %%textfont arial 9
+      %%center .
+      %%center © 2026 All Rights Reserved.
+    image: ''
+    tempo: 100
 ostinato_abc: |-
   X:1
   T:
@@ -82,10 +123,10 @@ ostinato_abc: |-
   L:1/4
   Q:100
   %%score [V1]
-  V:V1 clef=treble name="Marimba" snm="Marim."
+  V:V1 clef=treble name="Xylophone" snm="Xylop."
   K:C
   V:V1
-  %%MIDI program 12
+  %%MIDI program 13
   [da]2 |]
 ---
 

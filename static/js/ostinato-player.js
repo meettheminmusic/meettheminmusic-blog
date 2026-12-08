@@ -60,9 +60,11 @@
       .filter(function (s) { return s && s !== ':'; }).length;
   }
 
+  // Always quarter = tempo: abcjs reads a bare `Q:n` as eighth = n in 6/8, which would
+  // make each pass twice as long as the loop period computed below.
   function withTempo(abc, tempo) {
-    if (/^Q:.*$/m.test(abc)) return abc.replace(/^Q:.*$/m, 'Q:' + tempo);
-    return abc.replace(/^(L:.*\n)/m, '$1Q:' + tempo + '\n');
+    if (/^Q:.*$/m.test(abc)) return abc.replace(/^Q:.*$/m, 'Q:1/4=' + tempo);
+    return abc.replace(/^(L:.*\n)/m, '$1Q:1/4=' + tempo + '\n');
   }
 
   // ── One panel ────────────────────────────────────────────
@@ -89,10 +91,24 @@
     var beatsPerBar = score.num * (4 / score.den);   // quarter units
     var bars = Math.max.apply(null, score.parts.map(function (p) { return p.bars; }));
 
-    ABCJS.renderAbc(scoreEl.id, abc, {
-      // Staff fits the panel width at full scale; responsive 'resize' shrinks it unreadably on phones.
-      add_classes: true, staffwidth: Math.min(740, (scoreEl.clientWidth || 740) - 32),
-      paddingleft: 16, paddingright: 16, paddingtop: 18, paddingbottom: 14,
+    panel.querySelector('.op-count').textContent =
+      score.parts.length === 1 ? '1 part' : score.parts.length + ' parts';
+
+    // Render on first open: a collapsed <details> has no width to size the staff from.
+    var rendered = false;
+    function renderScore() {
+      if (rendered) return;
+      rendered = true;
+      ABCJS.renderAbc(scoreEl.id, abc, {
+        // Staff fits the panel width at full scale; responsive 'resize' shrinks it unreadably on phones.
+        add_classes: true, staffwidth: Math.min(740, (scoreEl.clientWidth || 740) - 32),
+        paddingleft: 16, paddingright: 16, paddingtop: 18, paddingbottom: 14,
+      });
+    }
+    if (panel.open) renderScore();
+    panel.addEventListener('toggle', function () {
+      if (panel.open) renderScore();
+      else if (isPlaying) stop();
     });
 
     // Mixer: one volume slider + mute per part.

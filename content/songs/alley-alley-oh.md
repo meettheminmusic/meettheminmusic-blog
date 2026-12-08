@@ -99,4 +99,16 @@ abc_scores:
     tempo: 110
 description: Free sheet music and lyrics for 'Alley Alley Oh,' a So-Do bordun sea-shanty for elementary xylophone accompaniment practice, in G Major, 4/4 meter.
 seo_title: 'Alley Alley Oh: Lyrics and Sheet Music | Elementary Music'
+ostinato_abc: |-
+  X:1
+  T:
+  M:4/4
+  L:1/4
+  Q:110
+  %%score [V1]
+  V:V1 clef=treble name="Xylophone" snm="Xylop."
+  K:C
+  V:V1
+  %%MIDI program 13
+  [gd']2 [gd'] [gd'] |[dd']2 [dd'] [dd'] |]
 ---
