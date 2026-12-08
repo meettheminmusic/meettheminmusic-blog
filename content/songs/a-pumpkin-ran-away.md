@@ -35,7 +35,13 @@ source: The Progressive Music Series for Basal Use in Primary, Intermediate, and
 source_url: https://www.google.com/books/edition/The_Progressive_Music_Series_for_Basal_U/Yf2AAAAAIAAJ?hl=en&gbpv=1&pg=PA83&printsec=frontcover&dq=pumpkin
 panels:
   - heading: Standard
-    sanitized_abc: ''
+    sanitized_abc: |-
+      K:D  M:2/4  L:1/8
+      M:2/4
+      L:1/8
+      K:D
+      D| FD FD | E3 E| GE GE | F3 F ||
+      AA Ac | dc/2B/2  AG |F2 E2 | D3 |]
     scores:
       - label: Standard
         notation: |-
