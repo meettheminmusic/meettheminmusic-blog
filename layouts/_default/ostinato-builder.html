@@ -1162,7 +1162,7 @@ async function togglePlay() {
     var voices = await Promise.all(orderedParts().filter(partHasContent).map(async function(part){
       var s = new ABCJS.synth.CreateSynth();
       await s.init({ audioContext: audioCtx, visualObj: ABCJS.renderAbc('*', generateScoreABC(part))[0],
-        options: {} });   // abcjs prime() reads options.swing, so options must exist
+        options: { soundFontUrl: '/soundfonts/' } });   // self-hosted like the song player; prime() also needs options to exist
       await s.prime();
       var gain = audioCtx.createGain();
       gain.gain.value = partLevel(part);

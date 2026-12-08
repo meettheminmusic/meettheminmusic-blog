@@ -57,3 +57,5 @@
 
 .op-score { overflow-x: auto; }
 .op-score .abcjs-tempo { display: none; }
+.op-hint { margin: 0 0 8px; font-size: 0.8125rem; color: #9a3412; }
+.op-hint:empty { display: none; }

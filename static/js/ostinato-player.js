@@ -83,6 +83,7 @@
     var tempoNum = panel.querySelector('.op-tempo-num');
     var mixer    = panel.querySelector('.op-mixer');
     var scoreEl  = panel.querySelector('.op-score');
+    var hint     = panel.querySelector('.op-hint');
 
     var tempo = score.tempo;
     range.value = tempo; tempoNum.textContent = tempo;
@@ -201,11 +202,14 @@
       try {
         if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
         if (audioCtx.state === 'suspended') await audioCtx.resume();
-        playBtn.textContent = '\u25B6 Loading\u2026'; playBtn.disabled = true;
+        playBtn.textContent = '\u25B6 Loading\u2026'; playBtn.disabled = true; hint.textContent = '';
         var hdr = withTempo(score.header, tempo);
         buffers = await Promise.all(score.parts.map(async function (p) {
           var s = new ABCJS.synth.CreateSynth();
-          await s.init({ audioContext: audioCtx, visualObj: ABCJS.renderAbc('*', p.abc(hdr))[0], options: {} });
+          // Self-hosted soundfonts, same as the song player (abc-player-coordinator.js). The abcjs
+          // default is a remote host that Safari does not load from.
+          await s.init({ audioContext: audioCtx, visualObj: ABCJS.renderAbc('*', p.abc(hdr))[0],
+            options: { soundFontUrl: '/soundfonts/' } });
           await s.prime();
           p.gain = audioCtx.createGain();
           p.gain.gain.value = level(p);
@@ -226,6 +230,7 @@
       } catch (err) {
         console.error('Ostinato playback error:', err);
         stop();
+        hint.textContent = 'Audio could not be loaded. Check your connection and try again.';
       }
     }
 
