@@ -1,7 +1,11 @@
 ---
 title: Grandma's Glasses
 date: 2026-04-01
+draft: true
+unlisted: false
+featured: false
 card_image: /images/uploads/repentand-seekchristjesus-y0I85D5QKvs-unsplash.jpg
+tonal_concepts: []
 rhythmic_concepts:
   - Duple vs Triple
 activity_types:
@@ -10,6 +14,8 @@ social_concepts:
   - Family
 movement_concepts:
   - Fine motor
+supports_adaptations: []
+language_origins: []
 keys:
   - unpitched
 modes:
@@ -20,6 +26,7 @@ meters:
   - triple
 source: ''
 source_url: ''
+panels: []
 abc_notation: |-
   X:1 
   T:Grandmas Glasses
@@ -35,7 +42,7 @@ abc_notation: |-
   %%printtempo 0
   Q:1/4=116
   K:C clef=perc stafflines=0
-  AA AA AA zA| AA AA A2 |
+  AA AA | AA zA| AA AA | A2 z2 ||
   w: These are grand-mas glass-es and this is grand-mas hat
   M:6/8
   Q:3/8=116
@@ -43,7 +50,7 @@ abc_notation: |-
   w: This is the way she folds her hands and plac-es them on her lap.
   M:2/4
   Q:1/4=116
-  AA AA AA zA| AA AA A2 |
+  AA AA | AA zA| AA AA | A2 z2 |
   w: These are grand-pas glass-es and this is grand-pas hat
   M:6/8
   Q:3/8=116
@@ -64,9 +71,12 @@ sanitized_abc: |-
   AA AA AA zA| AA AA A2 |
   M:6/8
   AAA A2A | A2A A3 | uA3uA3 |uA3 z3|]
+abc_image: ''
 abc_tempo: 116
+abc_scores: []
+ostinato_abc: ''
+description: Free notation, lyrics, and an elementary lesson plan for teaching duple vs. triple meter with the fingerplay 'Grandma's Glasses,' in Chant, mixed meter.
 seo_title: "Grandma's Glasses: Lyrics and Lesson Plan | Elementary Music"
-description: "Free notation, lyrics, and an elementary lesson plan for teaching duple vs. triple meter with the fingerplay 'Grandma's Glasses,' in Chant, mixed meter."
 ---
 
 {{< callout title="" >}}
