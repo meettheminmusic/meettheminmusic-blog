@@ -1,7 +1,5 @@
 ---
 title: Old King Glory
-seo_title: "Old King Glory: Lyrics and Lesson Plan | Elementary Music"
-description: "Free notation, lyrics, and an elementary lesson plan for the circle turn-taking game 'Old King Glory,' teaching Mi-Re-Do and So-Do, in G Major, 4/4 meter."
 date: 2026-06-17T19:46:00-04:00
 draft: false
 unlisted: false
@@ -59,10 +57,21 @@ abc_notation: |-
   %%textfont arial 9
   %%center .
   %%center © 2026 All Rights Reserved.
-sanitized_abc: ''
+sanitized_abc: |-
+  K:G  M:4/4  L:1/8
+  M:4/4
+  L:1/8
+  K:G
+  B2 B2 BA GE | D4 G2 zG |
+  m: 4/4
+  AG AB A2 zG|AG AB A2 zF|
+  m: 4/4
+  B2 B,B, BB B, B,| B2 BA G2 z2|]
 abc_image: ''
 abc_tempo: 120
 abc_scores: []
+description: Free notation, lyrics, and an elementary lesson plan for the circle turn-taking game 'Old King Glory,' teaching Mi-Re-Do and So-Do, in G Major, 4/4 meter.
+seo_title: 'Old King Glory: Lyrics and Lesson Plan | Elementary Music'
 ---
 
 **<u>Activity</u>**
