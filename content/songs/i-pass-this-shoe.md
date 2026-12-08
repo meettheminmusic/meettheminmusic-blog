@@ -35,7 +35,13 @@ source: ''
 source_url: ''
 panels: []
 abc_notation: ''
-sanitized_abc: ''
+sanitized_abc: |-
+  K:G  M:4/4  L:1/4
+  M:4/4
+  L:1/4
+  K:G
+  D | DB B/2A/2 G/2E/2| D E D D ||
+  c3/2 B/2 A3/2 G/2 | F/2D/2 E/2F/2 G :|]
 abc_image: ''
 abc_tempo: 120
 abc_scores:
