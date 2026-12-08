@@ -44,7 +44,14 @@ abc_notation: |-
   %%textfont arial 9
   %%center 
   %%center
-sanitized_abc: ''
+sanitized_abc: |-
+  M:2/4
+  L:1/8
+  K:D phr
+  A2 AG |F2 FD | E2 F2 | D4||
+  A2 Bc | d2 dA | c2 d2 | A4 ||
+  d2 de |d2 A2| c2 B2 | A4||
+  A2 AG| F2 F-D |E2 F2| D4|]
 abc_image: ''
 abc_tempo: 120
 abc_scores: []
