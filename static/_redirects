@@ -15,3 +15,21 @@
 /songs                           /songs/                           301
 /books                           /books/                           301
 /posts                           /posts/                           301
+
+# /MMC2027 conference page: Cloudflare Pages matches redirects case-sensitively,
+# so every capitalization of the short link is listed. Canonical: /mmc2027/
+/mmc2027                          /mmc2027/                          301
+/MMC2027                             /mmc2027/                          301
+/MMC2027/                            /mmc2027/                          301
+/Mmc2027                             /mmc2027/                          301
+/Mmc2027/                            /mmc2027/                          301
+/mMC2027                             /mmc2027/                          301
+/mMC2027/                            /mmc2027/                          301
+/mmC2027                             /mmc2027/                          301
+/mmC2027/                            /mmc2027/                          301
+/MMc2027                             /mmc2027/                          301
+/MMc2027/                            /mmc2027/                          301
+/MmC2027                             /mmc2027/                          301
+/MmC2027/                            /mmc2027/                          301
+/mMc2027                             /mmc2027/                          301
+/mMc2027/                            /mmc2027/                          301
