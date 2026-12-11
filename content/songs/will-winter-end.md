@@ -150,4 +150,24 @@ abc_scores:
       B2 B2 | z2 z2 |B2 B2 | z2 z2 |]
     image: ''
     tempo: null
+ostinato_abc: |-
+  X:1
+  T:
+  M:2/4
+  L:1/4
+  Q:1/4=100
+  %%score [V1 V2 V3]
+  V:V1 clef=perc stafflines=1 stem=up name="Clap" snm="Clap"
+  V:V2 clef=perc stafflines=1 stem=up name="Pat (lap)" snm="Pat"
+  V:V3 clef=perc stafflines=1 stem=up name="Stamp" snm="Stamp"
+  K:C
+  V:V1
+  %%MIDI transpose -32
+  !style=x!B z |!style=x!B !style=x!B/2!style=x!B/2 |]
+  V:V2
+  %%MIDI transpose -26
+  B/2B/2 B |z z |]
+  V:V3
+  %%MIDI transpose -35
+  B B |z z |]
 ---
