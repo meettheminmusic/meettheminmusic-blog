@@ -4,9 +4,13 @@ date: 2026-12-15T13:35:00-05:00
 draft: false
 unlisted: true
 featured: false
-card_image: ''
-tonal_concepts: []
-rhythmic_concepts: []
+card_image: /images/uploads/Swanage_Punch_&_Judy.JPG
+tonal_concepts:
+  - So-Do
+  - So-La-Ti-Do
+rhythmic_concepts:
+  - 1/6 Notes
+  - Pickups
 activity_types: []
 social_concepts: []
 movement_concepts: []
