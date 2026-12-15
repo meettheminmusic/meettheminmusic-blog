@@ -19,7 +19,14 @@ source: ''
 source_url: ''
 panels: []
 abc_notation: ''
-sanitized_abc: ''
+sanitized_abc: |-
+  M:4/4
+  L:1/16
+  K:F
+  C2| FF3 F2 CC DDCC D2C2 || F2F2 F2 CC DDEE F2  ||
+  C2| FF2F F2 CC DDCC D2C2 || FF2F F2 CC DDEE F2  ||
+  C2| FFFF F2 CC DDCC D2C2 || FFFF F2 CC DDEE F2  ||
+  C2| FF2F F2 CC DDCC D2C2 || FF2F F2 CC DDEE F2  |]
 abc_image: ''
 abc_tempo: 120
 abc_scores:
@@ -48,7 +55,7 @@ abc_scores:
       "Call"C2| FFFF F2 "Resp."CC DDCC D2C2 || "Call"FFFF F2 "Resp."CC DDEE F2  || 
       w:Oh, we can do it too! Pun-ci-nell-a Pun-ci-nell-a. We can do it too! Pun-ci-nell-a from the zoo!
       M:4/4
-      "Call"C2| FF2F F2 "Resp."CC DDCC D2C2 || "Call"FF2F F2 "Resp."CC DDEE F2  || 
+      "Call"C2| FF2F F2 "Resp."CC DDCC D2C2 || "Call"FF2F F2 "Resp."CC DDEE F2  |]
       w:Oh, who do you choose? Pun-ci-nell-a Pun-ci-nell-a. Who do you choose? Pun-ci-nell-a from the zoo!
       %%textfont arial 9
       %%center .
